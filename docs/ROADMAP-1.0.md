@@ -61,7 +61,7 @@ These leave out holidays, testing new releases, and surprises; adding 20% for th
   - [ ] `mobile/metro.config.js` folder check matches `web-foo` and is case-sensitive on Windows.
   - [ ] `phoneStudium.test.ts` repeats helpers from `phoneFixture.ts`.
   - [ ] Replace Expo's placeholder app icon with a Studium icon.
-- [ ] **🎬 Gameplay trailer.** _(2 to 3 days)_ A short video (30 to 60 seconds) for the Releases page, the README and social media: planning a class, the pet's mood changing, ticking off a task and earning tokens, the Shop, and pets roaming the desktop, fetching the Focus Ball and leaving sticky notes. **Do this after** the new graphics, sounds and themes, so it shows the 1.0 look.
+- [ ] **🎬 Gameplay trailer.** _(2 to 3 days)_ A short video (30 to 60 seconds) for the Releases page, the README and social media. Reuse the showcase's content and order: the 30-second pitch, then the planner path and the "Try it yourself" moments from the demo cheat sheet (`docs/demo/cheat-sheet.md` on `feature/demo-stand`): planning a class, the pet's mood changing, ticking off a task and earning tokens, the Shop, and pets roaming the desktop, fetching the Focus Ball and leaving sticky notes. What changes is the look and sound: record it with the 1.0 graphics and sprites, the new sounds, and the new themes. **Do this after** those three are done.
 - [ ] **🎨 Themes.** _(3 to 5 days)_ Studium has light and dark today (`web/src/App.tsx`). Add more color themes (for example a pastel one and a high-contrast one), with a picker in Settings and theme previews. Decide whether themes are free or Shop items.
 
 ## About a week each
