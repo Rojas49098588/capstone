@@ -6,20 +6,58 @@ Where an item depends on another, it says so. The order is by size, not always t
 
 ## Total estimate
 
-The estimates below add up to **about 67 to 93 working days** (the "To decide" ideas not counted):
+_Updated 2026-12-07: payments moved to 1.1 (owner's decision). Collab mode stays in 1.0: people at the showcase liked it._
+
+The 1.0 items add up to **about 52 to 73 working days** (payments and the "To decide" ideas not counted):
 
 | Section | Working days |
 |---|---|
 | Quick wins | 2 to 3 |
 | A few days each | 10 to 15 |
 | About a week each | 15 to 20 |
-| Several weeks each | 40 to 55 |
+| Several weeks each (phone App Store, collab) | 25 to 35 |
 
-- **Full-time (5 days a week):** 13 to 19 weeks, so 1.0 around **mid-March to mid-April 2027**.
-- **Part-time (about half that pace, e.g. alongside classes):** 27 to 37 weeks, so around **June to August 2027**.
-- **Without collab mode and payments** (they're about 40% of the work and could come in 1.1): 37 to 53 working days, or 7 to 11 weeks full-time, so around **late January to February 2027**.
+With the schedule below (full-time over winter break and summer, about half-time during the spring semester), 1.0 comes out around **late June 2027**. These leave out surprises; adding 20% is safer.
 
-These leave out holidays, testing new releases, and surprises; adding 20% for those is safer.
+## Schedule
+
+Full-time over winter break and from mid-May, about 2 to 3 days a week while spring classes are on. Adjust the dates if the semester's are different.
+
+**Phase 1: Wrap up and quick wins (Dec 7 to 23)**
+
+| When | Work |
+|---|---|
+| Dec 7 to 11 (finals, light) | Close the click bug. Sound credits. First draft of the app description. |
+| Dec 14 to 18 | Desktop and web fixes. Planner follow-ups (Soon setting, ≡ menu on hover). |
+| Dec 21 to 23 | Phone app fixes, including the Studium app icon. |
+| Dec 24 to Jan 1 | Off. |
+
+**Phase 2: The 1.0 look (Jan 4 to Feb 14)**
+
+| When | Work |
+|---|---|
+| Jan 4 to 8 | 🎨 Themes. |
+| Jan 11 to 15 | 🔊 Sounds. Start the list of sprites needed. |
+| Jan 18 to Feb 14 (classes start) | 🖼️ Graphics and sprites: pet animation frames first, then decor, food and toy art, then icons. |
+
+**Phase 3: Pets and collab (Feb 15 to Apr 18)**
+
+| When | Work |
+|---|---|
+| Feb 15 to 28 | Pet personalities and hidden favorite foods. |
+| Mar 1 to 7 | Collab mode design: invites, who can edit, and how the pet's mood works with two people. Write the spec before any code. |
+| Mar 8 to Apr 18 (spring break full-time) | Build collab mode. Release it to testers as a 0.x version and get two people using one project. |
+
+**Phase 4: Launch (Apr 19 to late June)**
+
+| When | Work |
+|---|---|
+| Apr 19 to May 2 | 🎬 Trailer, using the showcase script with the 1.0 look, plus a short collab moment. 📝 Final pass on the description, with new screenshots. |
+| May 3 to 16 (finals, lighter) | Phone app: Google sign-in, TestFlight and Android `.apk`, two-device sync checks. |
+| May 17 to Jun 4 (summer, full-time) | Phone app: notifications, project detail, Sign in with Apple, Delete account. Submit to the App Store. |
+| Jun 7 to late June | Apple review (often 1 to 2 weeks, longer if rejected), last fixes, then **release 1.0** with the trailer. |
+
+Release a small version (0.14, 0.15, …) at the end of each phase so testers catch problems early. If sprites run long, move the trailer back rather than recording it twice.
 
 ## Quick wins (under a day each)
 
@@ -61,7 +99,7 @@ These leave out holidays, testing new releases, and surprises; adding 20% for th
   - [ ] `mobile/metro.config.js` folder check matches `web-foo` and is case-sensitive on Windows.
   - [ ] `phoneStudium.test.ts` repeats helpers from `phoneFixture.ts`.
   - [ ] Replace Expo's placeholder app icon with a Studium icon.
-- [ ] **🎬 Gameplay trailer.** _(2 to 3 days)_ A short video (30 to 60 seconds) for the Releases page, the README and social media. Reuse the showcase's content and order: the 30-second pitch, then the planner path and the "Try it yourself" moments from the demo cheat sheet (`docs/demo/cheat-sheet.md` on `feature/demo-stand`): planning a class, the pet's mood changing, ticking off a task and earning tokens, the Shop, and pets roaming the desktop, fetching the Focus Ball and leaving sticky notes. What changes is the look and sound: record it with the 1.0 graphics and sprites, the new sounds, and the new themes. **Do this after** those three are done.
+- [ ] **🎬 Gameplay trailer.** _(2 to 3 days)_ A short video (30 to 60 seconds) for the Releases page, the README and social media. Reuse the showcase's content and order: the 30-second pitch, then the planner path and the "Try it yourself" moments from the demo cheat sheet (`docs/demo/cheat-sheet.md` on `feature/demo-stand`): planning a class, the pet's mood changing, ticking off a task and earning tokens, the Shop, and pets roaming the desktop, fetching the Focus Ball and leaving sticky notes. What changes is the look and sound: record it with the 1.0 graphics and sprites, the new sounds, and the new themes, and add a short collab moment (two people ticking off tasks for one pet). **Do this after** those and collab mode are done.
 - [ ] **🎨 Themes.** _(3 to 5 days)_ Studium has light and dark today (`web/src/App.tsx`). Add more color themes (for example a pastel one and a high-contrast one), with a picker in Settings and theme previews. Decide whether themes are free or Shop items.
 
 ## About a week each
@@ -77,7 +115,10 @@ These leave out holidays, testing new releases, and surprises; adding 20% for th
 ## Several weeks each
 
 - [ ] **Phone app: notifications and the App Store.** _(2 to 3 weeks)_ Due-date and pet-care reminders; tapping a project to see its requirements and tasks; Sign in with Apple and an in-app Delete account (the App Store requires both with Google sign-in); then the App Store submission.
-- [ ] **Collab mode.** _(3 to 4 weeks)_ Share a project and its pet with a classmate. Decide first: how invites work, who can edit, and how the pet's mood works with two people. Write the design before any code.
+- [ ] **Collab mode.** _(3 to 4 weeks)_ Share a project and its pet with a classmate. Decide first: how invites work, who can edit, and how the pet's mood works with two people. Write the design before any code. In 1.0 because people at the showcase liked it.
+
+## After 1.0 (version 1.1)
+
 - [ ] **Payments and paid currency.** _(3 to 4 weeks)_ Real-money purchases tied to the account and restorable on any device, plus the **link bonus** for everyone who linked an account. Needs the Firebase Blaze plan for the server code that confirms payments.
 
 ## To decide: in 1.0 or later?
