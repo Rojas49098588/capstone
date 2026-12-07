@@ -28,7 +28,7 @@ Full-time over winter break and from mid-May, about 2 to 3 days a week while spr
 | When | Work |
 |---|---|
 | Dec 7 to 11 (finals, light) | Close the click bug. Sound credits. First draft of the app description. |
-| Dec 14 to 18 | Desktop and web fixes. Planner follow-ups (Soon setting, ≡ menu on hover). |
+| Dec 14 to 18 | Version number display. Desktop and web fixes. Planner follow-ups (Soon setting, ≡ menu on hover). |
 | Dec 21 to 23 | Phone app fixes, including the Studium app icon. |
 | Dec 24 to Jan 1 | Off. |
 
@@ -63,6 +63,7 @@ Release a small version (0.14, 0.15, …) at the end of each phase so testers ca
 
 - [ ] **Close the click bug.** After the laptop sleeps and wakes, click and drag a pet. If it works, move "pets and sticky notes stop responding to clicks" to Fixed in `bugs.md` with `2c31743`. _(minutes)_
 - [ ] **Sound credits.** Add the source link and licence for `meow`, `bark`, `ribbit` and `coo` in the README's "Pet sounds" section. _(under an hour)_
+- [ ] **Show the version number.** Studium doesn't show its version anywhere today, so testers can't tell which build they have. Show it at the bottom of Settings (for example "Studium 0.13.0") and in the tray icon's tooltip, from `app.getVersion()` (the version in `desktop/package.json`). _(about an hour)_
 - [ ] **Desktop and web fixes** from `ROADMAP.md` ("Desktop and web", "Food and the window", "Toys"). _(about 1 to 2 days in all)_
   - [ ] Ticking off a pending task says "You estimated 0 min" and shows the unlinked-task message.
   - [ ] Every task-form save records an empty due date in the task's history.
